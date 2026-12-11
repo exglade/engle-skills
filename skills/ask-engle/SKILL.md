@@ -47,7 +47,7 @@ Tell the user what to do next, and why. Suggest; let the user run it.
 | The user wants to…                                  | Skill                 |
 | --------------------------------------------------- | --------------------- |
 | Wire these skills into a project                    | `setup-engle`         |
-| Find missing typecheck, lint, test, or CI tooling   | `audit-tooling`       |
+| Find missing tooling, tests, or agent guardrails    | `audit-tooling`       |
 | Get the big picture of a repo or one part of it     | `map-code`            |
 | Understand how one area of the code works           | `how`                 |
 | Know why code is built this way                     | `why`                 |
