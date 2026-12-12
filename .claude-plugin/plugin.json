@@ -9,6 +9,7 @@
   "license": "MIT",
   "skills": [
     "./skills/ask-engle",
+    "./skills/audit-guardrails",
     "./skills/audit-tooling",
     "./skills/create-verify-skill",
     "./skills/diagnose-bug",

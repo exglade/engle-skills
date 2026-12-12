@@ -96,7 +96,8 @@ See [Other recommended skills](#other-recommended-skills) for skills from other 
 | ---------- | ----------------------- | ------------------------------------------------------ |
 | Start      | `setup-engle` ⚑         | Wire these skills into a project                       |
 | Start      | `ask-engle` ⚑           | Suggest the next skill or step                         |
-| Project    | `audit-tooling` ⚑       | Find missing tooling and agent guardrails              |
+| Project    | `audit-tooling` ⚑       | Find missing tooling, tests, and agent settings        |
+| Project    | `audit-guardrails` ⚑    | Find what a mistake could destroy, and what stops it   |
 | Understand | `map-code` ⚑            | An HTML guide to a repo or part of it, with diagrams   |
 | Understand | `how`                   | How one area or flow of the code works                 |
 | Understand | `why`                   | Why the code is built the way it is                    |

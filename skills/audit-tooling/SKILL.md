@@ -1,13 +1,13 @@
 ---
 name: audit-tooling
-description: Checks whether a project has the tooling and guardrails agents need to work safely, from typecheck, lint, and tests to agent hooks, permissions, and secret scanning, skips what would be overkill, and suggests what fits each gap. Use when starting on a project, when agents keep missing errors or breaking things a check would stop, or when the user asks what tooling or guardrails are missing. Not for proving a change works; use a verify-* skill or create-verify-skill. Not for writing AGENTS.md or CLAUDE.md; use write-for-agents.
+description: Checks whether a project has the tooling agents need to work safely, from typecheck, lint, and tests to agent hooks, permissions, and secret scanning, skips what would be overkill, and suggests what fits each gap. Use when starting on a project, when agents keep missing errors or breaking things a check would stop, or when the user asks what tooling or agent settings are missing. Not for proving a change works; use a verify-* skill or create-verify-skill. Not for writing AGENTS.md or CLAUDE.md; use write-for-agents. Not for whether a mistake could reach production or be undone; use audit-guardrails.
 disable-model-invocation: true
 license: MIT
 ---
 
 # Audit tooling
 
-Find what tooling and guardrails exist, what's missing or weak, and what fits this project. Report and suggest;
+Find what tooling exists, what's missing or weak, and what fits this project. Report and suggest;
 change no project files. Each fix is the user's call, and on a team repo the team's.
 
 ## 1. Learn the project
@@ -72,7 +72,7 @@ assume which.
   only when the agent remembers it. Instructions should mostly point to commands.
 - For each gap or weak spot: one default that fits the stack and what the project already uses, plus one line on
   why. "Add `tsc --noEmit` as `typecheck`; the project has TypeScript but no typecheck script."
-- Rank: guardrails first (secrets, destructive commands), then fast feedback (typecheck, single test),
+- Rank: protection first (secrets, destructive commands), then fast feedback (typecheck, single test),
   then wider tests, then polish (git hooks).
 - Flag undocumented commands: a command that works but isn't in the instructions file or README is one agents
   won't find.
