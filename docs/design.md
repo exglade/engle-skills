@@ -97,7 +97,11 @@ Official references for skill authoring best practices:
 - **Engineering principles only:** what good code, architecture and tests look like.
 - Each file has: rule, why, applies when, skip when, smells, test.
 - "Skip when" stops blind enforcement, e.g. DRY versus code that only looks alike.
-- The index in the skill lists them, grouped as tests, design, changing code, and debugging and proof.
+- The index in the skill lists them, grouped as tests, design, changing code, and debugging and proof. A bare
+  `/principles` prints it, since nobody remembers a long list of names.
+- Every use ends with a `Principles:` line naming what was used and skipped. An auto skill that leaves no trace can't
+  be checked. The line is defined only in `principles`, not in the skills that link to it, so it shows up only when
+  the skill loaded.
 - Users and projects can turn principles off with a line like "Principles off: smallest-change" in AGENTS.md or
   CLAUDE.md. The opt-out lives only in `principles`; skills that link to it don't repeat it.
 

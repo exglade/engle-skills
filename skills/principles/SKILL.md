@@ -1,6 +1,6 @@
 ---
 name: principles
-description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, debugging after failed fixes, trusting a benchmark, or when the user names a principle such as DRY, boundaries, or test behavior.
+description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, debugging after failed fixes, trusting a benchmark, when the user names a principle such as DRY, boundaries, or test behavior, or asks which engineering principles exist.
 license: MIT
 metadata:
   source: Adapted from pstack (principles, architect), MIT.
@@ -18,8 +18,20 @@ being broken.
   matter.
 - Project conventions win. If the project documents a rule that conflicts, follow the project.
 - Skip any principle the user's or the project's rules turn off, such as a line in AGENTS.md or CLAUDE.md like
-  "Principles off: dont-repeat-yourself, smallest-change". Say which ones you skipped.
+  "Principles off: dont-repeat-yourself, smallest-change". List them as skipped in the `Principles:` line.
 - Check the skip-when line first, then report a finding as "this looks like X, because Y", not as a violation.
+- When the user runs `/principles` with nothing else, print the index below and stop. They're looking for a name to
+  pick.
+
+## Trace
+
+End your reply with one line naming the principles you used and any you skipped, so the user can see which ones ran:
+
+```text
+Principles: smallest-change, test-behavior; skipped dont-repeat-yourself (the two blocks only look alike)
+```
+
+Add the line even when you found nothing, and leave it out when you only printed the index.
 
 ## Index
 
