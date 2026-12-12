@@ -14,8 +14,8 @@ being broken.
 ## How to use
 
 - If the user names principles, use only those.
-- Otherwise, pick the two to four most relevant to the code at hand; applying all of them buries the findings that
-  matter.
+- Otherwise, use every principle whose "Reach for it when" in the index below fits the code at hand. Leave out the
+  rest; forcing one that doesn't fit buries the findings that matter.
 - Project conventions win. If the project documents a rule that conflicts, follow the project.
 - Skip any principle the user's or the project's rules turn off, such as a line in AGENTS.md or CLAUDE.md like
   "Principles off: dont-repeat-yourself, smallest-change". List them as skipped in the `Principles:` line.
