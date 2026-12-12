@@ -39,7 +39,9 @@ Wire the collection into this project. Skills work without it; this makes the on
 
 Suggest these; they're manual, so the user runs them.
 
-- `/audit-tooling` when the project's typecheck, lint, or test commands are missing or unclear.
+- `/audit-tooling` when the project's typecheck, lint, or test commands are missing or unclear, or agents have no
+  hooks or deny rules.
+- `/audit-guardrails` when agents work near production data, infrastructure, or real secrets.
 - `/create-verify-skill` when there's an app to run and no `verify-*` skill yet. Look in the project's
   `.claude/skills/` and `.agents/skills/`.
 
