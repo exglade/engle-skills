@@ -19,6 +19,9 @@ Source: [Skills](https://code.claude.com/docs/en/skills), [Memory](https://code.
 Checked 2026-10-25.
 
 - Every skill is also a slash command: `/name`.
+- `anthropic` and `claude` are reserved in skill names
+  ([best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)). Avoid them
+  in every skill, so it loads in Claude too.
 - `skill-creator`: Anthropic's skill for creating, testing, and tuning skills, from
   [anthropics/skills](https://github.com/anthropics/skills). Install it if it's missing.
 - `disable-model-invocation: true`: only the user can run it. Its description stays out of context, and it isn't
