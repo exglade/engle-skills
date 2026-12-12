@@ -1,12 +1,8 @@
 # Writing a skill
 
-Style preferences for skills. The format and the authoring process come from `skill-creator` and the
-[Agent Skills specification](https://agentskills.io/specification); this file only adds what they leave open.
-Agent-specific options are in `agent-options.md`.
-
-Use `skill-creator` for the process (`$skill-creator` in Codex; `/skill-creator` in
-Claude Code, or `/<plugin>:skill-creator` when installed as a plugin). Use the two together: skill-creator runs
-the process and doesn't cover style; apply these rules to what it writes. Where they differ on style, these win.
+Style rules for skills. Use `skill-creator` for the authoring process (`$skill-creator` in Codex, `/skill-creator`
+in Claude Code) and the [Agent Skills specification](https://agentskills.io/specification) for the format. Apply
+these rules to what skill-creator writes; where they differ on style, these win.
 
 ## Scope
 
@@ -26,7 +22,7 @@ the process and doesn't cover style; apply these rules to what it writes. Where 
 | `metadata`      | Optional. String keys and values                                                           |
 | `allowed-tools` | Optional, experimental. Space-separated pre-approved tools; support varies by agent        |
 
-- Agents add their own fields, like `disable-model-invocation`. See `agent-options.md`.
+- Agents add their own fields, like `disable-model-invocation`.
 - Quote a value that contains `: `; YAML breaks on it.
 
 ## Names
@@ -58,20 +54,19 @@ description: Splits a spec or plan into thin tickets that list what blocks them.
 
 - Start with one or two lines on what the skill does.
 - Then one `##` section per topic: steps, rules, output format.
-- Match strictness to risk: state the goal and let the agent choose where many approaches work; give the exact
-  command where a step is fragile.
+- Keep `SKILL.md` under 500 lines. Link every reference file from `SKILL.md`, not from another reference; agents may
+  read a nested file only in part. Start a reference over 100 lines with a contents list.
 - Add a **Gotchas** section for concrete mistakes the agent makes without being told. Keep it in `SKILL.md`; the
   agent may not know when to open a separate file for it. When you correct an agent, add the correction here.
 - If the agent writes the same helper logic on every run, bundle it as a script in `scripts/`.
 - Workflow skills end with a step that checks the result works. Rule and reference skills don't need one.
-- Write only for the agent running the skill. Notes for maintainers, such as how to add a reference file or "keep this in
-  sync with the README", go in the source repo's docs; an installed skill runs in other projects, where "the README" means
-  theirs.
+- Write only for the agent running the skill. Notes for maintainers, such as how to add a reference file or "keep
+  this in sync with the README", go in the source repo's docs; an installed skill runs in other projects, where "the
+  README" means theirs.
 
 ## Links between skills
 
 - Name the other skill and give a fallback: "Use the `review-code` skill if it's available; otherwise…".
 - Link only to files in the skill's own folder; install paths differ between agents.
-- A skill that others call must stay auto-triggered. See `agent-options.md`.
 - Defer to the project: its conventions beat the skill.
 - Borrowed text: check the license before copying.
