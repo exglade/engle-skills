@@ -1,6 +1,6 @@
 ---
 name: principles
-description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, debugging after failed fixes, trusting a benchmark, when the user names a principle such as DRY, boundaries, or test behavior, or asks which engineering principles exist.
+description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, deciding whether a code comment should stay, debugging after failed fixes, trusting a benchmark, when the user names a principle such as DRY, boundaries, or test behavior, or asks which engineering principles exist.
 license: MIT
 metadata:
   source: Adapted from pstack (principles, architect), MIT.
@@ -56,6 +56,7 @@ Add the line even when you found nothing, and leave it out when you only printed
 | [make-operations-idempotent](references/make-operations-idempotent.md) | A command or job can be retried or crash halfway |
 | [separate-shared-state](references/separate-shared-state.md)   | Several actors write the same thing          |
 | [make-the-easy-path-right](references/make-the-easy-path-right.md) | Agents keep copying the wrong pattern    |
+| [comments-earn-their-place](references/comments-earn-their-place.md) | Writing, reviewing, or cleaning up comments |
 
 ### Changing code
 
