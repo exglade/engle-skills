@@ -123,7 +123,8 @@ See [Other recommended skills](#other-recommended-skills) for skills from other 
 ## Principles
 
 `principles` holds engineering heuristics, each with when to apply it and when to skip it. Other skills use the ones
-that fit. Name one to focus a review: "/review-code against DRY".
+that fit and end with a `Principles:` line naming the ones used. Run `/principles` alone to list them, or name one
+to focus a review: "/review-code against DRY".
 
 - **Tests:** test behavior, arrange-act-assert, tests encode intent.
 - **Design:** model the domain, deep modules, boundary discipline, type-system discipline, minimize reader load, don't
