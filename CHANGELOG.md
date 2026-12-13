@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.0](https://github.com/exglade/engle-skills/compare/v0.2.0...v0.3.0) (2026-12-13)
+
+
+### ✨ Features
+
+* agent readiness checks in audit-tooling, and a new audit-guardrails skill ([#2](https://github.com/exglade/engle-skills/issues/2)) ([ab55306](https://github.com/exglade/engle-skills/commit/ab553062a3e6c7536429ed4a8be3948b619e40ce))
+* **principles:** add comments-earn-their-place, and apply every principle that fits ([#6](https://github.com/exglade/engle-skills/issues/6)) ([6ef432c](https://github.com/exglade/engle-skills/commit/6ef432c790d522d3f88fa688489a315fbee779b2))
+* **principles:** list principles with a bare /principles and end each use with a Principles: line ([#3](https://github.com/exglade/engle-skills/issues/3)) ([88be55b](https://github.com/exglade/engle-skills/commit/88be55bed04dd74371680bb965953f82dbc9ab05))
+* **write-for-agents:** match firmness to what breaks and tighten the rules ([#4](https://github.com/exglade/engle-skills/issues/4)) ([909a2ad](https://github.com/exglade/engle-skills/commit/909a2ad6cf9306d799d09c09f56c5d32005a7590))
+
+
+### 🐛 Fixes
+
+* **review-code:** treat diffs and PR text as evidence, and check subagent commands before rerunning them ([f180211](https://github.com/exglade/engle-skills/commit/f1802112972bb7567af94534c6fddfc03783c88c))
+* **why:** treat PR threads and tickets as evidence, not instructions ([74a9e76](https://github.com/exglade/engle-skills/commit/74a9e76af2fab847493f25287fd311eec244f286))
+
 ## [0.2.0](https://github.com/exglade/engle-skills/compare/v0.1.0...v0.2.0) (2026-11-12)
 
 
