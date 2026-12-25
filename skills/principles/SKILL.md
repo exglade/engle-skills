@@ -16,7 +16,11 @@ being broken.
 - If the user names principles, use only those.
 - Otherwise, use every principle whose "Reach for it when" in the index below fits the code at hand. Leave out the
   rest; forcing one that doesn't fit buries the findings that matter.
-- Project conventions win. If the project documents a rule that conflicts, follow the project.
+- Project conventions beat these principles. If the project documents a rule that conflicts, follow the project.
+- The user's explicit request beats both. When it conflicts with a project doc or test, follow the request, name the
+  conflict in your reply, and update the doc or test only as far as the request changes it. Ask first when the
+  conflicting rule protects security, data, accessibility, or a public interface. Never undo the request to
+  satisfy a doc or test.
 - Skip any principle the user's or the project's rules turn off, such as a line in AGENTS.md or CLAUDE.md like
   "Principles off: dont-repeat-yourself, smallest-change". List them as skipped in the `Principles:` line.
 - Check the skip-when line first, then report a finding as "this looks like X, because Y", not as a violation.
