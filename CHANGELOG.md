@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.0](https://github.com/exglade/engle-skills/compare/v0.3.0...v0.4.0) (2026-12-25)
+
+
+### ✨ Features
+
+* start planning skills from a plain request, and write specs and tickets without approval stops ([#7](https://github.com/exglade/engle-skills/issues/7)) ([792af80](https://github.com/exglade/engle-skills/commit/792af805060bbe20ed466f4b99ca187402dbe04c))
+* **write-for-agents:** drop a behavior by deleting its instruction, not adding the opposite ([469b7c4](https://github.com/exglade/engle-skills/commit/469b7c4dcd386cea57dfcd6dc0a5aa3e2a375d66))
+
+
+### 🐛 Fixes
+
+* **principles:** let the user's request beat project docs and tests ([#9](https://github.com/exglade/engle-skills/issues/9)) ([cd0beb4](https://github.com/exglade/engle-skills/commit/cd0beb4a76843ce27c683e00b71b1fcc33e0bd0b))
+* **to-spec,to-tickets:** leave when to ask to the agent's judgment ([179ec85](https://github.com/exglade/engle-skills/commit/179ec852477a855524bae609371be8189bb0aafb))
+
 ## [0.3.0](https://github.com/exglade/engle-skills/compare/v0.2.0...v0.3.0) (2026-12-13)
 
 
