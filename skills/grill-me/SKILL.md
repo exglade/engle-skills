@@ -8,7 +8,8 @@ metadata:
 
 # Grill me
 
-Interview the user until you both understand the plan the same way. Write no files unless the user asks.
+Interview the user until you both understand the plan the same way. Write no files unless the user asks
+or accepts the decision log below.
 
 ## Go deeper first
 
@@ -70,8 +71,20 @@ Format each round like this:
 - Decisions are the user's. Put each one to them and wait.
 - Push back when an answer looks wrong, and say why.
 
+## Long sessions
+
+Early decisions fade from a long conversation. A short session needs no file.
+
+- After a round, when about 20 decisions are settled and the frontier still isn't empty, offer once to keep a decision
+  log. Offer sooner if earlier parts of the conversation have already been summarized away. If the user declines,
+  carry on and don't ask again.
+- On a yes, write `.scratch/grill/<date>-<slug>.md` with everything settled so far, then update it after every round:
+  - **Decisions:** each with its reason and the options rejected.
+  - **Findings:** facts looked up, with their sources.
+  - **Open:** questions still on the frontier.
+
 ## Finish
 
 1. Done when the frontier is empty: every branch visited, nothing silently assumed.
-2. Summarize the decisions as a short list.
+2. Summarize the decisions as a short list. If there's a decision log, bring it up to date and give its path.
 3. Act on the plan only after the user confirms the summary. To write it down, suggest `to-spec`.
