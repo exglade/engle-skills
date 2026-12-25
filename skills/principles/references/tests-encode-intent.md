@@ -11,6 +11,7 @@
 **Smells:**
 
 - Code bent into an odd shape so an old test passes.
+- A requested change reverted to get a test green.
 - An assertion loosened with no change in requirements.
 - A test deleted or skipped to get green.
 - Many tests that only restate the code (tautological tests).
