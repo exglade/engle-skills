@@ -47,10 +47,15 @@ The inner loop of engineering: from a feature or idea an engineer receives, to a
 
 ### Trigger modes
 
-| Mode        | For                                                       | Examples                             |
-| ----------- | --------------------------------------------------------- | ------------------------------------ |
-| Manual only | Entry points I start: heavy, writes files, or rare        | implement-spec, to-tickets, grill-me |
-| Auto        | Skills other skills call, or that match a plain request   | implement, review-code, how, unslop  |
+| Mode        | For                                                                      | Examples                               |
+| ----------- | ------------------------------------------------------------------------ | -------------------------------------- |
+| Manual only | Big builds, setup and occasional checks, or wording too generic to match | implement-spec, audit-tooling, handoff |
+| Auto        | Skills other skills call, or that match a plain request                  | implement, review-code, grill-me       |
+
+- The test for auto: could the agent usefully start it from a plain request? Agents can't see a manual-only skill, so
+  asking for one in plain words, or through another agent, doesn't find it.
+- Writing to `.scratch/` alone doesn't make a skill manual. `to-spec` and `to-tickets` are auto; their descriptions
+  limit them to engineering work.
 
 ### Best practices references
 
@@ -82,6 +87,13 @@ Official references for skill authoring best practices:
   and committing specs meant writing that pointer into the team's AGENTS.md. To keep a spec, the user asks the
   agent to write it into the project's docs.
 - Specs and tickets go in `.scratch/work/<feature>/`: `spec.md` and `tickets/NN-<slug>.md`.
+- Specs and tickets are written for agents, not for the user to review. They carry decisions, reasons, and findings out
+  of a conversation too long for one context window, into pieces a subagent can build from. So `to-spec` and
+  `to-tickets` don't stop for approval; the user aligns in `grill-me` and reviews the built result on its own branch.
+  Guesses are marked as assumptions and listed in `implement-spec`'s final report.
+- `grill-me` writes no file by default. In a long session it offers a decision log in `.scratch/grill/`, which
+  `to-spec` reads. "Long" means about 20 settled decisions with more to come: an agent can count decisions, but can't
+  reliably tell how full its context is.
 - Each ticket lists what blocks it. `implement-spec` works the tickets that have no open blockers, one subagent and
   worktree each, then merges. It reviews the whole branch once at the end; subagents skip per-ticket review.
 - The orchestrator owns the work folder in the main checkout. Subagents get a brief with the ticket text and spec

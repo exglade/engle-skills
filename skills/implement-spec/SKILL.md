@@ -47,7 +47,8 @@ You are the orchestrator. Get every ticket in the spec built and merged onto one
    finding adds layers and tests nobody needs.
 8. **Clean up** every subagent worktree.
 9. Done when every ticket is `done`, the Act on findings are fixed, and you've reported the integration branch, each
-   ticket's outcome, and anything left open.
+   ticket's outcome, the assumptions built in from the spec and tickets, and anything left open. The user may not have
+   read either, so this report is where they catch a wrong guess.
 
 ## Rules
 
