@@ -89,7 +89,7 @@ Official references for skill authoring best practices:
 - Specs and tickets go in `.scratch/work/<feature>/`: `spec.md` and `tickets/NN-<slug>.md`.
 - Specs and tickets are written for agents, not for the user to review. They carry decisions, reasons, and findings out
   of a conversation too long for one context window, into pieces a subagent can build from. So `to-spec` and
-  `to-tickets` don't stop for approval; the user aligns in `grill-me` and reviews the built result on its own branch.
+  `to-tickets` have no approval step; the user aligns in `grill-me` and reviews the built result on its own branch.
   Guesses are marked as assumptions and listed in `implement-spec`'s final report.
 - `grill-me` writes no file by default. In a long session it offers a decision log in `.scratch/grill/`, which
   `to-spec` reads. "Long" means about 20 settled decisions with more to come: an agent can count decisions, but can't

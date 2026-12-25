@@ -16,8 +16,8 @@ build the wrong way.
 
 - The work folder is `.scratch/work/`. Specs are working files; `.scratch/` keeps them out of the team's repo.
 - Keep work local. Publish to a team tracker or the project's docs only when the user asks.
-- The spec goes in `<work folder>/<feature>/spec.md`. Pick a short kebab-case `<feature>` slug. If the
-  feature already has a spec, update it instead of starting over.
+- The spec goes in `<work folder>/<feature>/spec.md`. Pick a short kebab-case `<feature>` slug. If the feature
+  already has a spec, update it.
 
 ## Steps
 
@@ -27,10 +27,8 @@ build the wrong way.
 3. Pick the test seams, with one line per seam on what it catches and what it misses. Prefer existing seams and the
    highest one that works; fewer seams mean fewer, sturdier tests. Use the `principles` skill if it's available:
    `test-behavior` and `deep-modules`.
-4. Write `spec.md` from [assets/spec.md](assets/spec.md) without stopping for approval; the user reviews the built
-   result.
-5. Done when every decision from step 1 is in the spec, and you've told the user its path and any assumptions, one
-   line each.
+4. Write `spec.md` from [assets/spec.md](assets/spec.md).
+5. Done when every decision from step 1 is in the spec, and you've told the user its path and any assumptions.
 
 ## Rules
 

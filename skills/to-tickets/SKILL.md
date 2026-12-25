@@ -16,8 +16,8 @@ the context a subagent needs to build it without the conversation.
 - The work folder is `.scratch/work/`. Tickets are working files; `.scratch/` keeps them out of the team's repo.
 - Keep work local. Publish to a team tracker only when the user asks.
 - Tickets go in `<work folder>/<feature>/tickets/`. If a spec exists, use its `<feature>` folder.
-- If the folder already has tickets, keep the `in-progress` and `done` ones as they are, and ask before replacing the
-  open ones.
+- If the folder already has tickets, keep the `in-progress` and `done` ones as they are; `implement-spec` relies on
+  their status.
 
 ## Steps
 
@@ -29,11 +29,10 @@ the context a subagent needs to build it without the conversation.
 4. **Draft slices** by the slice rules below. Give each ticket its blockers; a ticket with none can start at once.
    Give each its **Boundaries**: other tickets' work it must leave alone, and what must stay as it is. Parallel
    tickets need it most; it keeps them out of each other's way.
-5. **Check the split yourself.** Each ticket fits one context window, each blocker really gates its ticket, and every
-   decision and user story in the spec lands in a ticket. Merge, split, or reorder until all three hold.
+5. **Check the split.** Each ticket follows the slice rules, each blocker really gates its ticket, and every decision
+   and user story in the spec lands in a ticket.
 6. **Write one file per ticket** at `tickets/<NN>-<slug>.md` from [assets/ticket.md](assets/ticket.md). Number from
-   `01` in dependency order, blockers first. Separate files let subagents each take one. Write them
-   without stopping for approval; the user reviews the built result.
+   `01` in dependency order, blockers first. Separate files let subagents each take one.
 7. Done when every ticket has its file, and the user has the folder path, a short list of titles, and any assumptions.
 
 ## Sketch first
@@ -72,8 +71,8 @@ integrate-and-verify ticket.
 ## Gaps in the spec
 
 - When the spec leaves a detail open (an output format, an edge case), pick the likely answer, write it into the
-  ticket's acceptance criteria marked `(assumption)`, and list it when you finish so the user can overrule it.
-- Leave the spec as it is. Stop and ask before writing only when a gap would change the plan itself.
+  ticket's acceptance criteria marked `(assumption)`.
+- Leave the spec as it is; send the user back to `to-spec` only for gaps that change the plan.
 
 ## Rules
 
