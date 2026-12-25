@@ -1,7 +1,6 @@
 ---
 name: grill-me
-description: Stress-tests a plan, decision, or idea with rounds of questions until both sides share one understanding, laying out options first when the approach is open and sharpening fuzzy terms along the way. Use when the user wants holes poked in a plan, a decision challenged, or a vague task sharpened. Not for writing the result down; use to-spec.
-disable-model-invocation: true
+description: Stress-tests a plan, decision, or idea with rounds of questions until both sides share one understanding, laying out options first when the approach is open and sharpening fuzzy terms along the way. Use when the user asks to be grilled, or wants holes poked in a plan, a decision challenged, or a vague idea sharpened. Not for a quick clarifying question during other work. Not for writing the result down; use to-spec.
 license: MIT
 metadata:
   source: Adapted from mattpocock/skills (grilling, grill-me, domain-modeling), MIT.

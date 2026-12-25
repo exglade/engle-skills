@@ -1,7 +1,6 @@
 ---
 name: to-tickets
-description: Splits a spec, plan, or the current conversation into thin vertical tickets in the local work folder, each listing the tickets that block it. Use when the user wants work broken down, sliced, or planned into tickets, even without saying "tickets". Not for writing the spec; use to-spec.
-disable-model-invocation: true
+description: Splits an engineering spec or agreed plan into thin vertical tickets in the local work folder, each listing the tickets that block it. Use when the user asks for engineering work to be broken down, sliced, or planned into tickets, even without saying "tickets". Not for to-do lists or plans outside engineering. Not for writing the spec; use to-spec.
 license: MIT
 metadata:
   source: Adapted from mattpocock/skills (to-tickets), MIT.

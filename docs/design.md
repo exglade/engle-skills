@@ -47,10 +47,15 @@ The inner loop of engineering: from a feature or idea an engineer receives, to a
 
 ### Trigger modes
 
-| Mode        | For                                                       | Examples                             |
-| ----------- | --------------------------------------------------------- | ------------------------------------ |
-| Manual only | Entry points I start: heavy, writes files, or rare        | implement-spec, to-tickets, grill-me |
-| Auto        | Skills other skills call, or that match a plain request   | implement, review-code, how, unslop  |
+| Mode        | For                                                                      | Examples                               |
+| ----------- | ------------------------------------------------------------------------ | -------------------------------------- |
+| Manual only | Big builds, setup and occasional checks, or wording too generic to match | implement-spec, audit-tooling, handoff |
+| Auto        | Skills other skills call, or that match a plain request                  | implement, review-code, grill-me       |
+
+- The test for auto: could the agent usefully start it from a plain request? Agents can't see a manual-only skill, so
+  asking for one in plain words, or through another agent, doesn't find it.
+- Writing to `.scratch/` alone doesn't make a skill manual. `to-spec` and `to-tickets` are auto; their descriptions
+  limit them to engineering work.
 
 ### Best practices references
 

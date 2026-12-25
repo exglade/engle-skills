@@ -1,7 +1,6 @@
 ---
 name: to-spec
-description: Writes the plan agreed in the conversation as a spec in the local work folder, without interviewing again. Use when the user wants a plan written up, a spec drafted, or the outcome of a grilling session captured. Not for splitting work into tickets; use to-tickets.
-disable-model-invocation: true
+description: Turns an engineering plan agreed in the conversation into a spec in the local work folder, without interviewing again. Use when the user asks for a spec, or wants an agreed engineering discussion or grilling session written up as one. Not for a plan still being discussed, or for other notes and documents. Not for splitting work into tickets; use to-tickets.
 license: MIT
 metadata:
   source: Adapted from mattpocock/skills (to-spec), MIT.

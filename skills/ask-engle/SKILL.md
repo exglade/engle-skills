@@ -69,6 +69,5 @@ Tell the user what to do next, and why. Suggest; let the user run it.
 
 ## Notes
 
-- Manual-only skills run only when typed: `to-spec`, `to-tickets`, `implement-spec`, `grill-me`, `handoff`,
-  `improve-code`, `create-verify-skill`, `map-code`, `reflect`, `huh`, `setup-engle`, `audit-tooling`,
-  `audit-guardrails`, `prototype`, and this one.
+- Manual-only skills run only when typed: `implement-spec`, `handoff`, `improve-code`, `create-verify-skill`,
+  `map-code`, `reflect`, `huh`, `setup-engle`, `audit-tooling`, `audit-guardrails`, and this one.

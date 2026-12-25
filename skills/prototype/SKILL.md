@@ -1,7 +1,6 @@
 ---
 name: prototype
 description: Builds throwaway code that answers one design question, either a clickable state-model demo or several UI variants on one page. Use when the user wants to feel out whether logic, a state model, or a data shape holds up, or to compare what a screen could look like before committing.
-disable-model-invocation: true
 license: MIT
 metadata:
   source: Adapted from mattpocock/skills (prototype), MIT.

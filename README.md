@@ -103,10 +103,10 @@ See [Other recommended skills](#other-recommended-skills) for skills from other 
 | Understand | `why`                   | Why the code is built the way it is                    |
 | Understand | `what`                  | What a concept is, with its trade-offs                 |
 | Understand | `research`              | Answer a question from primary sources, with citations |
-| Plan       | `grill-me` ⚑            | Stress-test an idea until the plan is clear            |
-| Plan       | `prototype` ⚑           | Throwaway code that answers one design question        |
-| Plan       | `to-spec` ⚑             | Write the agreed plan as a local spec                  |
-| Plan       | `to-tickets` ⚑          | Split a spec into tickets with blockers                |
+| Plan       | `grill-me`              | Stress-test an idea until the plan is clear            |
+| Plan       | `prototype`             | Throwaway code that answers one design question        |
+| Plan       | `to-spec`               | Write the agreed plan as a local spec                  |
+| Plan       | `to-tickets`            | Split a spec into tickets with blockers                |
 | Build      | `implement`             | Build one ticket, test first where it's cheap          |
 | Build      | `implement-spec` ⚑      | Build a whole spec with parallel subagents             |
 | Debug      | `diagnose-bug`          | Build a feedback loop, find the root cause, fix it     |
