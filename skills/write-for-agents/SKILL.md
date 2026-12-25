@@ -25,6 +25,8 @@ section without reading the rest.
 - Match firmness to what breaks. Give the exact step where doing it differently breaks something: data, a parser,
   an irreversible action, a convention other files rely on. Elsewhere, give the goal and a default. When unsure,
   start loose and tighten after an agent gets it wrong.
+- To drop a behavior, delete its instruction. Adding the opposite ("don't ask for approval") is a new constraint, not
+  more freedom.
 - Match the user's firmness. "We should probably X" becomes a default, not a rule.
 - Give each non-obvious rule its reason, next to the rule. Agents generalize from the reason, and installed skills
   don't ship with design docs. One clause, not a paragraph: "Keep subagents out of the work folder; worktrees don't
