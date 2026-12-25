@@ -8,6 +8,11 @@
 
 The end-to-end behavior this ticket makes work, from the user's point of view. Not a layer-by-layer task list.
 
+## Context
+
+What the builder needs from the spec and won't find in the code: the decisions that shape this ticket with their
+reasons, options already rejected, and findings with their sources. Only what this ticket uses.
+
 ## Sketch
 
 Only in the sketch ticket; delete this section otherwise. Two or three call sites first, then the types and

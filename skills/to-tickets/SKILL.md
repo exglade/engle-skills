@@ -8,13 +8,16 @@ metadata:
 
 # To tickets
 
-Split the work into **tickets**: thin vertical slices, each listing the tickets that **block** it.
+Split the work into **tickets**: thin vertical slices, each listing the tickets that **block** it. Each ticket carries
+the context a subagent needs to build it without the conversation.
 
 ## Work folder
 
 - The work folder is `.scratch/work/`. Tickets are working files; `.scratch/` keeps them out of the team's repo.
 - Keep work local. Publish to a team tracker only when the user asks.
 - Tickets go in `<work folder>/<feature>/tickets/`. If a spec exists, use its `<feature>` folder.
+- If the folder already has tickets, keep the `in-progress` and `done` ones as they are, and ask before replacing the
+  open ones.
 
 ## Steps
 
@@ -26,12 +29,12 @@ Split the work into **tickets**: thin vertical slices, each listing the tickets 
 4. **Draft slices** by the slice rules below. Give each ticket its blockers; a ticket with none can start at once.
    Give each its **Boundaries**: other tickets' work it must leave alone, and what must stay as it is. Parallel
    tickets need it most; it keeps them out of each other's way.
-5. **Check with the user.** Show a numbered list of titles, blockers, and what each delivers, plus the sketch's
-   call sites and signatures if there is one. Ask whether the size is right, whether each blocker really gates its
-   ticket, and whether any should merge or split. Repeat until the user approves.
+5. **Check the split yourself.** Each ticket fits one context window, each blocker really gates its ticket, and every
+   decision and user story in the spec lands in a ticket. Merge, split, or reorder until all three hold.
 6. **Write one file per ticket** at `tickets/<NN>-<slug>.md` from [assets/ticket.md](assets/ticket.md). Number from
-   `01` in dependency order, blockers first. Separate files let subagents each take one.
-7. Done when every approved ticket has its file and the user has the folder path.
+   `01` in dependency order, blockers first. Separate files let subagents each take one. Write them
+   without stopping for approval; the user reviews the built result.
+7. Done when every ticket has its file, and the user has the folder path, a short list of titles, and any assumptions.
 
 ## Sketch first
 
@@ -69,8 +72,8 @@ integrate-and-verify ticket.
 ## Gaps in the spec
 
 - When the spec leaves a detail open (an output format, an edge case), pick the likely answer, write it into the
-  ticket's acceptance criteria as an assumption, and list it at the check-in so the user can overrule it.
-- Leave the spec as it is; send the user back to `to-spec` only for gaps that change the plan.
+  ticket's acceptance criteria marked `(assumption)`, and list it when you finish so the user can overrule it.
+- Leave the spec as it is. Stop and ask before writing only when a gap would change the plan itself.
 
 ## Rules
 

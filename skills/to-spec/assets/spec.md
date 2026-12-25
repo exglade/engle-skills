@@ -17,6 +17,15 @@ The solution, from the user's point of view.
 - Modules to build or change, and their interfaces
 - Architecture, schema, and API decisions
 - Technical clarifications from the developer
+- For each decision: the reason, and any option rejected and why, so no agent reopens it
+
+## Findings
+
+Facts the plan rests on, from the code, docs, or experiments, each with its source.
+
+## Assumptions
+
+Details nobody settled, with the answer picked for each.
 
 ## Testing decisions
 

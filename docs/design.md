@@ -87,6 +87,10 @@ Official references for skill authoring best practices:
   and committing specs meant writing that pointer into the team's AGENTS.md. To keep a spec, the user asks the
   agent to write it into the project's docs.
 - Specs and tickets go in `.scratch/work/<feature>/`: `spec.md` and `tickets/NN-<slug>.md`.
+- Specs and tickets are written for agents, not for the user to review. They carry decisions, reasons, and findings out
+  of a conversation too long for one context window, into pieces a subagent can build from. So `to-spec` and
+  `to-tickets` don't stop for approval; the user aligns in `grill-me` and reviews the built result on its own branch.
+  Guesses are marked as assumptions and listed in `implement-spec`'s final report.
 - Each ticket lists what blocks it. `implement-spec` works the tickets that have no open blockers, one subagent and
   worktree each, then merges. It reviews the whole branch once at the end; subagents skip per-ticket review.
 - The orchestrator owns the work folder in the main checkout. Subagents get a brief with the ticket text and spec
