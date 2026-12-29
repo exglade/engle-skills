@@ -1,6 +1,6 @@
 ---
 name: implement
-description: Builds one ticket from the local work folder, or one brief from implement-spec, end to end, test-first where it's cheap, then reviews and commits it. Use only when the user names a ticket to implement, or when implement-spec hands a brief to a subagent. Not for everyday coding requests or a whole spec; use implement-spec for a spec.
+description: Builds one ticket from the local work folder, or one brief from implement-spec, end to end, test-first where it's cheap, then commits and reviews it. Use only when the user names a ticket to implement, or when implement-spec hands a brief to a subagent. Not for everyday coding requests or a whole spec; use implement-spec for a spec.
 license: MIT
 metadata:
   source: Adapted from mattpocock/skills (implement), MIT.
@@ -49,9 +49,22 @@ Build one ticket end to end.
 1. Check each acceptance criterion and show evidence: a test, a command, or output. Confirm the ticket's
    **Boundaries** held. If the project has a `verify-*` skill, use it to prove user-facing behavior on the
    running app.
-2. Review your diff, uncommitted changes included, with the `review-code` skill if it's available; otherwise review
-   it yourself against the ticket and the Build rules. Fix what you find. Skip this step when implement-spec says so;
-   it reviews the whole branch at the end.
-3. Commit to the current branch.
-4. Working alone, set **Status** to `done`.
-5. Done when it's committed and you've reported what changed, the evidence, and anything left open.
+2. Commit your work to the current branch. If a review fix breaks something, this commit is the way back. The
+   **base** below is the commit you started the ticket from.
+3. Review everything since the base with the `review-code` skill if it's available, and name the base; on the main
+   branch its default range would be empty. Otherwise review it yourself against the ticket and the Build rules. Skip
+   steps 3 and 4 when implement-spec says to skip review; it reviews the whole branch at the end.
+4. Fix what you find, then squash the fixes in:
+   - Fix only what this ticket's change caused or was meant to fix. Report problems in the surrounding code instead;
+     squashed in, they'd be hidden under this ticket's message.
+   - Commit each fix with `git commit --fixup <the commit it corrects>`, and rerun the checks it could affect.
+   - Squash with `git -c sequence.editor=true rebase -i --autosquash <base>`. Do this only when every commit since the
+     base is yours and unpushed. If it conflicts (run `git rebase --abort`) or refuses to start, leave the fixes as
+     separate commits and say so.
+5. Working alone, set **Status** to `done`.
+6. Done when it's committed and you've reported:
+   - what changed, and the evidence
+   - what the review led you to fix
+   - every existing test you changed or deleted, and the requirement behind each, so the user can spot a test bent to
+     fit the code
+   - anything left open, including problems found outside this ticket
