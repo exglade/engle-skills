@@ -98,7 +98,7 @@ With a correct seam:
 
 1. Turn the minimized repro into a failing test.
 2. Watch it fail.
-3. Apply the fix.
+3. Apply the fix at the cause, not where the symptom showed (`fix-root-causes`).
 4. Watch it pass.
 5. Re-run the Phase 1 loop on the original, un-minimized scenario.
 
