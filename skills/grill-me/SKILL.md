@@ -38,7 +38,9 @@ Leave choices that belong to the user open.
 ## Ask in rounds
 
 1. Ask the whole frontier in one round; one question at a time is slow. Number each question and recommend an
-   answer. For a choice, list the options and their trade-offs first.
+   answer. For a choice, list the options and their trade-offs first. Explain each option in plain words, with one
+   concrete case from the task, before any code or shorthand. Say when a name in an example is made up, such as an
+   alias or a placeholder.
 2. Wait for the answers.
 3. Recompute the frontier and ask the next round.
 
@@ -69,6 +71,8 @@ Format each round like this:
   searches.
 - While a lookup runs, ask the questions that don't depend on it.
 - Decisions are the user's. Put each one to them and wait.
+- When the user says someone else decides, note it as a question for that person and drop its branch from the
+  frontier.
 - Push back when an answer looks wrong, and say why.
 
 ## Long sessions
@@ -81,9 +85,11 @@ Early decisions fade from a long conversation; a decision log keeps them.
   - **Decisions:** each with its reason and the options rejected.
   - **Findings:** facts looked up, with their sources.
   - **Open:** questions still on the frontier.
+  - **Questions for others:** each with who should answer it.
 
 ## Finish
 
 1. Done when the frontier is empty: every branch visited, nothing silently assumed.
-2. Summarize the decisions as a short list. If there's a decision log, bring it up to date and give its path.
+2. Summarize the decisions, and any questions for others, as short lists. If there's a decision log, bring it up to
+   date and give its path.
 3. Act on the plan only after the user confirms the summary. To write it down, suggest `to-spec`.
