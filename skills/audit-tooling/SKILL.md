@@ -72,6 +72,8 @@ assume which.
   only when the agent remembers it. Instructions should mostly point to commands.
 - For each gap or weak spot: one default that fits the stack and what the project already uses, plus one line on
   why. "Add `tsc --noEmit` as `typecheck`; the project has TypeScript but no typecheck script."
+- Name the realistic mistake each suggestion stops, and what already stops it. When what's left is unlikely or
+  already covered, say so and stop.
 - Rank: protection first (secrets, destructive commands), then fast feedback (typecheck, single test),
   then wider tests, then polish (git hooks).
 - Flag undocumented commands: a command that works but isn't in the instructions file or README is one agents
