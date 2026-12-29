@@ -76,10 +76,14 @@ Run this only when the user asks for an adversarial review, to "try to break it"
   finding alone:
   - **P0:** breaks production or data, opens a security hole, or the intent's main path fails. Drop other work.
   - **P1:** wrong behavior on a real path, or a spec requirement missing. Fix before merge.
-  - **P2:** works today but will cost later: a broken principle, an unhandled edge case, hard-to-change code.
+  - **P2:** works today but will cost later: a broken principle, an edge case likely enough to matter,
+    hard-to-change code.
   - **P3:** minor: naming, polish, a small smell. Fix if cheap.
+- Set each priority by how likely the problem is, how bad it would be, and what already catches it.
 - List findings by priority, P0 first. Findings that are wrong, nitpicky, or missing context get no priority; list
   them under **Dismissed** with the reason, so the user can overrule it.
+- Manual QA, sign-offs, release steps, and repo-wide gaps, such as CI not running tests, aren't code findings. List
+  them on the **Outside the code** line.
 - Then recommend what to do, in buckets. Unlike the priority, this depends on the situation: the user's urgency,
   the ticket's scope, and what each fix costs.
   - **Act on:** fix now. Default: P0 and P1.
@@ -110,5 +114,16 @@ Recommendation
 
 Safe because: <the one fact>, proven by <command/output> | unproven
 Outside this diff: <one line each, suggest `improve-code`>
+Outside the code: <one line each>
 Summary: Spec <n findings, worst>; Standards <n, worst>; Risk <n, worst>
 ```
+
+## Comment on a PR
+
+When reviewing someone else's PR, draft one top-level comment, and post it only after the user approves it.
+
+- Skip a PR that's merged or closed, and say which.
+- Don't restate what the PR does. With nothing in Act on or Consider, the comment is "LGTM".
+- Otherwise group items under **Before merge** (Act on), **Worth fixing** (Consider), and **Minor** (Noted). Number
+  each item, give it a bold headline, then the impact and a suggested fix.
+- Put checks outside the code, such as manual QA or a sign-off, on one last line, not as items to fix.
