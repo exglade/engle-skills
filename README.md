@@ -127,9 +127,10 @@ See [Other recommended skills](#other-recommended-skills) for skills from other 
 that fit and end with a `Principles:` line naming the ones used. Run `/principles` alone to list them, or name one
 to focus a review: "/review-code against DRY".
 
-- **Tests:** test behavior, arrange-act-assert, tests encode intent.
+- **Tests:** test behavior, tests earn their place, arrange-act-assert, tests encode intent.
 - **Design:** model the domain, deep modules, boundary discipline, type-system discipline, minimize reader load, don't
-  repeat yourself, idempotent operations, separate shared state, make the easy path right.
+  repeat yourself, idempotent operations, separate shared state, make the easy path right, comments earn their
+  place.
 - **Changing code:** smallest change, redesign from first principles, sequence verifiable units, outcome-oriented
   execution.
 - **Debugging and proof:** fix root causes, attack the premise, explain the number, prove it works.

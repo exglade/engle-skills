@@ -21,4 +21,4 @@ like a key that must exist in two tables.
 - Checking an exact error message no caller reads.
 
 **Test:** Imagine two edits. Break the behavior: the test must fail. Restructure the internals without changing
-results: the test must pass. Keep tests that do both. Rewrite or delete the rest.
+results: the test must pass. Rewrite or delete a test that fails either check.

@@ -1,6 +1,6 @@
 ---
 name: principles
-description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, deciding whether a code comment should stay, debugging after failed fixes, trusting a benchmark, when the user names a principle such as DRY, boundaries, or test behavior, or asks which engineering principles exist.
+description: Engineering principles for writing, reviewing, and improving code, each with when it applies and when to skip it. Use before fixing any bug or writing any test, even when the fix or test looks obvious, and when writing or reviewing code, judging whether tests are worth keeping, shaping a design, planning a migration, finding why agents keep copying a wrong pattern, deciding whether a code comment should stay, debugging after failed fixes, trusting a benchmark, when the user names a principle such as DRY, boundaries, or test behavior, or asks which engineering principles exist.
 license: MIT
 metadata:
   source: Adapted from pstack (principles, architect), MIT.
@@ -16,6 +16,7 @@ being broken.
 - If the user names principles, use only those.
 - Otherwise, use every principle whose "Reach for it when" in the index below fits the code at hand. Leave out the
   rest; forcing one that doesn't fit buries the findings that matter.
+- Read the file of each principle that fits before you act; the index only says when it applies.
 - Project conventions beat these principles. If the project documents a rule that conflicts, follow the project.
 - The user's explicit request beats both. When it conflicts with a project doc or test, follow the request, name the
   conflict in your reply, and update the doc or test only as far as the request changes it. Ask first when the
@@ -41,11 +42,12 @@ Add the line even when you found nothing, and leave it out when you only printed
 
 ### Tests
 
-| Principle                                                | Reach for it when                             |
-| -------------------------------------------------------- | --------------------------------------------- |
-| [test-behavior](references/test-behavior.md)             | Writing, changing, or judging a test          |
-| [arrange-act-assert](references/arrange-act-assert.md)   | A test does several things or is hard to read |
-| [tests-encode-intent](references/tests-encode-intent.md) | A test blocks a change, or a fix edits a test |
+| Principle                                                    | Reach for it when                                   |
+| ------------------------------------------------------------ | --------------------------------------------------- |
+| [test-behavior](references/test-behavior.md)                 | Writing, changing, or judging a test                |
+| [tests-earn-their-place](references/tests-earn-their-place.md) | Adding a test beside similar ones, or cleaning up a suite |
+| [arrange-act-assert](references/arrange-act-assert.md)       | A test does several things or is hard to read       |
+| [tests-encode-intent](references/tests-encode-intent.md)     | A test blocks a change, or a fix edits a test       |
 
 ### Design
 

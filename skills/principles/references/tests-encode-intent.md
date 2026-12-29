@@ -6,7 +6,7 @@
 
 **Applies when:** A test fails during a change, or a fix touches a test.
 
-**Skip when:** Never. This one always holds.
+**Skip when:** Removing a test that duplicates another while the suite passes (tests-earn-their-place).
 
 **Smells:**
 
