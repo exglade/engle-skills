@@ -61,8 +61,11 @@ When a rule makes a sentence worse, fix the sentence another way or leave it.
 
 - No em dashes. Use a period or a comma.
 - Colons before a list or an example, not as a connector mid-sentence.
-- Bold sparingly. A bold label that restates its own line ("**Speed:** Speed improved") becomes prose. Keep short
-  group labels in comments and messages, such as "When it happens:" or "Not affected:"; they let a busy reader scan.
+- Keep lists as lists, and keep a bold label that names an item's topic; readers scan by it. When the label only
+  repeats its line ("**Speed:** Speed improved"), keep the label and rewrite the line with a fact from the text, or
+  cut the item if it has none.
+- Elsewhere, bold sparingly. Short group labels in comments and messages, such as "When it happens:" or "Not
+  affected:", stay for the same reason.
 - Sentence-case headings. Straight quotes. No decorative emoji.
 
 ## Replies
