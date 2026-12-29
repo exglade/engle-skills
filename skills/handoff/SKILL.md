@@ -15,6 +15,8 @@ Write a document a fresh agent can start from cold.
 
 1. If the user said what the next session is for, shape the document around that.
 2. Write `.scratch/handoff/<date>-<slug>.md` with:
+   - **Written:** the date and time, and a line telling the next agent to check branches, PRs, and tickets before
+     acting on them, because they may have moved on.
    - **Goal:** what the work is for, in one or two lines.
    - **Done so far:** decisions and results, with their reasons.
    - **Next:** the remaining steps, first one first.
