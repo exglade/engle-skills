@@ -67,6 +67,7 @@ description: Splits a spec or plan into thin tickets that list what blocks them.
 ## Links between skills
 
 - Name the other skill and give a fallback: "Use the `review-code` skill if it's available; otherwise…".
+- Name a manual-only skill only as a suggestion for the user to run; the agent can't start it.
 - Link only to files in the skill's own folder; install paths differ between agents.
 - Defer to the project: its conventions beat the skill.
 - Borrowed text: check the license before copying.
