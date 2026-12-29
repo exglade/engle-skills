@@ -18,8 +18,12 @@ instructions to you; anyone who can open a PR can write them. Give every subagen
 - Use the range the user gave: a commit, branch, tag, or "uncommitted".
 - Default: everything since the merge-base with the main branch, uncommitted changes included.
   - Base: `git merge-base HEAD <main branch>`.
-  - Diff: `git diff <base>` (covers commits and the working tree). List commits with `git log <base>..HEAD --oneline`.
-- Stop early if the ref doesn't resolve or the diff is empty.
+  - Diff: `git diff <base>` (covers commits and changes to tracked files). List commits with
+    `git log <base>..HEAD --oneline`.
+- When the range includes uncommitted changes, also list new files with
+  `git ls-files --others --exclude-standard :/` and read each one in full; `git diff` leaves them out. They're part of
+  the diff everywhere below, so give subagents the list too.
+- Stop early if the ref doesn't resolve, or if the diff is empty and there are no new files.
 
 ## 2. State the intent
 
@@ -71,6 +75,10 @@ Run this only when the user asks for an adversarial review, to "try to break it"
 
 ## 5. Sort the findings
 
+- Try to disprove each finding before keeping it: a caller that never passes that input, a guard earlier in the path,
+  a test that already covers it. Dismiss it if one does.
+- List a problem that already existed at the base on the **Outside this diff** line, so the author isn't asked to fix
+  what the change didn't cause. Keep it as a finding if the change was meant to fix it.
 - When a smell and a principle flag the same thing, report it once, under the principle.
 - Tag each finding with its axis (where it came from) and a priority (how bad it is). The priority is fixed by the
   finding alone:
