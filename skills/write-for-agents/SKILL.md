@@ -23,8 +23,9 @@ section without reading the rest.
 - Moderate detail. Cover the common path; leave rare edge cases to the agent's judgment. Exhaustive instructions
   send agents down paths that don't apply.
 - Match firmness to what breaks. Give the exact step where doing it differently breaks something: data, a parser,
-  an irreversible action, a convention other files rely on. Elsewhere, give the goal and a default. When unsure,
-  start loose and tighten after an agent gets it wrong.
+  an irreversible action, a convention other files rely on. Elsewhere, say what a good result contains and let the
+  agent choose the steps: "cite `file:line` for every claim" works in any repo; a list of files to read doesn't. When
+  unsure, start loose and tighten after an agent gets it wrong.
 - To drop a behavior, delete its instruction. Adding the opposite ("don't ask for approval") is a new constraint, not
   more freedom.
 - Match the user's firmness. "We should probably X" becomes a default, not a rule.
