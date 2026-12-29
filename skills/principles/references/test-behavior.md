@@ -14,6 +14,8 @@ like a key that must exist in two tables.
 
 - Asserting a private helper was called, or internal call order.
 - Mocking the module's own internal collaborators instead of what's outside it.
+- A mock returns, raises, or writes something the real dependency never would, so the test passes against behavior that
+  doesn't exist. Base mocks on a recorded response, the dependency's docs or types, or a contract test.
 - Checking through a side channel, such as querying the database, when the interface can show the result.
 - The expected value comes from running the code under test, or recomputes it the way the code does. Take expected
   values from an independent source: a known-good literal, a worked example, the spec.

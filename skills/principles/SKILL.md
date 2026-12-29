@@ -79,5 +79,5 @@ Add the line even when you found nothing, and leave it out when you only printed
 | ------------------------------------------------------ | ------------------------------------------ |
 | [fix-root-causes](references/fix-root-causes.md)       | Fixing a bug                               |
 | [attack-the-premise](references/attack-the-premise.md) | Two fixes on one assumption have failed    |
-| [explain-the-number](references/explain-the-number.md) | Trusting or reporting a measured number    |
+| [explain-the-number](references/explain-the-number.md) | Planning or trusting a measured number     |
 | [prove-it-works](references/prove-it-works.md)         | Before calling any task done               |
