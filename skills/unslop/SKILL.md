@@ -61,10 +61,13 @@ When a rule makes a sentence worse, fix the sentence another way or leave it.
 
 - No em dashes. Use a period or a comma.
 - Colons before a list or an example, not as a connector mid-sentence.
-- Bold sparingly. A bold label that restates its own line ("**Speed:** Speed improved") becomes prose.
+- Bold sparingly. A bold label that restates its own line ("**Speed:** Speed improved") becomes prose. Keep short
+  group labels in comments and messages, such as "When it happens:" or "Not affected:"; they let a busy reader scan.
 - Sentence-case headings. Straight quotes. No decorative emoji.
 
 ## Replies
 
 - No "Great question!", "Certainly!", "I hope this helps!", or "Let me know if…".
 - No flattery. Answer directly.
+- For a team or tracker comment, lead with the point or the ask, keep only what the reader must know or decide, and
+  drop file paths they won't open.
