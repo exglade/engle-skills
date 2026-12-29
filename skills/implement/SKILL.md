@@ -14,6 +14,9 @@ Build one ticket end to end.
 
 - **Under implement-spec:** the orchestrator's brief is your ticket. Don't read or write the work folder; the
   orchestrator owns it.
+- **Tracker ticket:** if the user gave a tracker link or ID instead, read it with the tracker's tool. Skip the
+  work-folder steps here and in Finish, and leave the tracker's status to the user. If it's too vague to build,
+  grill it with the user first (`grill-me`).
 - **Working alone:**
   1. Find the ticket in the work folder, `.scratch/work/`.
   2. Read the ticket in full, and the spec in the same feature folder if there is one.
