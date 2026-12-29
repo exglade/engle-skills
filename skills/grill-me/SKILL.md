@@ -62,6 +62,8 @@ Format each round like this:
 
 - **Fuzzy words:** for a vague or overloaded term, propose one precise term: "By 'account', do you mean the Customer
   or the User?"
+- **Missing words:** when the user describes something their field already has a name for, give the name and what it
+  changes: "Not charging twice on a retry is called idempotency; it usually means an idempotency key."
 - **Scenarios:** invent concrete edge cases that force precise boundaries between concepts.
 - **The code:** when the user says how something works, check the code agrees. Surface contradictions.
 
@@ -69,7 +71,6 @@ Format each round like this:
 
 - Facts are your job. Look them up in the code, docs, or tools; use a subagent with a fresh context for wide
   searches.
-- While a lookup runs, ask the questions that don't depend on it.
 - Decisions are the user's. Put each one to them and wait.
 - When the user says someone else decides, note it as a question for that person and drop its branch from the
   frontier.
