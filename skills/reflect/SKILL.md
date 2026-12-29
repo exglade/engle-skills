@@ -19,7 +19,9 @@ user approves.
 
 Look for these, strongest signal first:
 
-- **Corrections:** a rejected tool call with a reason; "no, use X"; "actually…"; "X, not Y"; "remember: …".
+- **Corrections:** a rejected tool call with a reason; "no, use X"; "actually…"; "X, not Y"; "remember: …". Doubt
+  about the approach counts too: a question like "is X the right fix?", the same pushback twice, or the user
+  supplying the better idea. Find what thinking led there, not only what the right answer was.
 - **Repeats:** the same mistake or correction twice, in this session or already noted in the agent's rules.
 - **Friction:**
   - Slow to find a file or fact.
@@ -28,11 +30,18 @@ Look for these, strongest signal first:
   - Information the agent couldn't reach.
 - **Repeated requests:** the same multi-step ask across sessions, a candidate for a skill.
 
-Keep only lasting rules. Drop questions, one-off tasks, and vague feedback.
+Keep a lesson only if it would change what an agent does in another session. Drop one-off tasks and vague feedback.
+Merge lessons that one edit would fix.
 
 ## 3. Pick where each lesson lives
 
-Fix it at the highest level that works; text is the weakest fix, since nothing fails when an agent skips it.
+First ask why the agent got it wrong:
+
+- It didn't know: add text.
+- It knew, but the skill or rule didn't load: fix the trigger or description.
+- It loaded, but its check passed a bad result: fix the check.
+
+Then fix it at the highest level that works; text is the weakest fix, since nothing fails when an agent skips it.
 
 1. **Structure:** remove the wrong path. One owner for each piece of state, one way to do each task, dead code
    deleted.
@@ -54,13 +63,13 @@ For a rule line, pick the scope:
 
 - Search each target file for the same rule before proposing it.
 - If one exists, propose merging or replacing, not adding.
-- A rule that exists but was broken again is a repeat: move it up a level.
 - Flag a rules file over about 150 lines and suggest trimming it.
 
 ## 5. Propose, then apply
 
-1. List the lessons, most costly first. For each: the evidence (a quote or event), the level, the target, and the
-   exact text or change.
+1. List the lessons by reach: most projects first, then this project only. Lead with the few that matter, and
+   list the rest in one line each. For each: the evidence (a quote or event), the level, the target, the exact text
+   or change, and what the agent would have done differently with it.
 2. Wait for the user to pick. Apply only the picked ones.
 3. Write rule lines as one imperative bullet: "Use X for Y", not "X is better".
 4. For a skill edit, change the skill's source, not an installed copy; say where the source lives.
