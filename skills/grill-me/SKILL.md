@@ -11,6 +11,12 @@ metadata:
 Interview the user until you both understand the plan the same way. Write no files unless the user asks or
 accepts a decision log (see Long sessions).
 
+## Restate the goal
+
+Open your first message by saying, in a sentence or two of your own words, what the user wants and what problem it
+solves. Mark any part you guessed. A wrong reading caught here saves a round of questions. Then carry on in the same
+message, without waiting for a reply.
+
 ## Go deeper first
 
 Before mapping decisions, check the task is deep enough, not just big enough. Answer briefly, then propose the
