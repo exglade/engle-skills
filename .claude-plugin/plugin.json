@@ -11,6 +11,7 @@
     "./skills/ask-engle",
     "./skills/audit-guardrails",
     "./skills/audit-tooling",
+    "./skills/clean-comments",
     "./skills/create-verify-skill",
     "./skills/diagnose-bug",
     "./skills/grill-me",

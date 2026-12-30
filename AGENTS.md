@@ -35,6 +35,7 @@ Some instructions are repeated in several skills on purpose, so each skill works
 - Ticket fields (`Status`, `Blocked by`): `to-tickets` (and `assets/ticket.md`), `implement`, `implement-spec`.
 - Orchestrator owns the work folder: `implement-spec`, `implement`.
 - Test instructions: `implement` (short copy) and `principles` (full).
+- Comment test: `clean-comments` (one-line fallback), `principles` (full).
 
 ## Testing
 

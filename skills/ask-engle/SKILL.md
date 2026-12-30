@@ -60,6 +60,7 @@ Tell the user what to do next, and why. Suggest; let the user run it.
 | Stress-test a change by trying to break it          | `review-code`         |
 | Prove the app works, or update a stale verify skill | `create-verify-skill` |
 | Improve working code that's hard to change          | `improve-code`        |
+| Clean up code comments                              | `clean-comments`      |
 | Check code against a principle (DRY, boundaries…)   | `principles`          |
 | Write a pull request description                    | `pr`                  |
 | Keep a session's lessons so they don't repeat       | `reflect`             |

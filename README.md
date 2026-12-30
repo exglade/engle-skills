@@ -113,6 +113,7 @@ See [Other recommended skills](#other-recommended-skills) for skills from other 
 | Verify     | `create-verify-skill` ⚑ | Create or update a skill that proves the app works     |
 | Review     | `review-code`           | Review a diff for spec, standards, and risk            |
 | Review     | `improve-code` ⚑        | Find and rank improvements in existing code            |
+| Review     | `clean-comments`        | Clear out comments that don't earn their place         |
 | Ship       | `pr`                    | Write a PR description a reviewer can read fast        |
 | Any        | `handoff` ⚑             | Hand work over to another session or agent             |
 | Any        | `reflect` ⚑             | Keep a session's lessons so mistakes don't repeat      |

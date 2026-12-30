@@ -33,7 +33,7 @@ SOFTWARE.
 
 ## pstack
 
-Used in: `create-verify-skill`, `how`, `huh`, `principles`, `unslop`, `why`.
+Used in: `clean-comments`, `create-verify-skill`, `how`, `huh`, `principles`, `unslop`, `why`.
 
 Source: <https://github.com/cursor/plugins/tree/main/pstack>
 
