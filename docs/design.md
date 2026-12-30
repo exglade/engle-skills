@@ -98,6 +98,8 @@ Official references for skill authoring best practices:
   worktree each, then merges. It reviews the whole branch once at the end; subagents skip per-ticket review.
 - The orchestrator owns the work folder in the main checkout. Subagents get a brief with the ticket text and spec
   context, and never read or write the work folder; it doesn't exist in their worktrees.
+- `implement-spec` keeps a decision log, `decisions.md`, in the feature folder. The user reviews only at the end, and
+  early decisions would otherwise be lost when a long run gets summarized.
 - No `.scratch/AGENTS.md`. Agents don't auto-load a nested AGENTS.md, so rules there are read only when a skill
   opens it on purpose.
 - Skills still work without setup: each names `.scratch/work/` itself, so a teammate can install just one.

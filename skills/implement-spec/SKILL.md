@@ -19,8 +19,13 @@ You are the orchestrator. Get every ticket in the spec built and merged onto one
 - Subagents never touch the work folder. An ignored folder doesn't exist in their worktrees, and two agents writing
   one file collide.
 - Start every subagent with a fresh context, not a copy of this conversation. Give it a **brief** with everything
-  it needs: the ticket's text, the relevant parts of the spec, notes, and the commits it builds on.
+  it needs: the ticket's text, the relevant parts of the spec, notes, logged decisions that affect it, and the
+  commits it builds on.
 - **Work folder:** `.scratch/work/`.
+- Keep a **decision log** in `<work folder>/<feature>/decisions.md`. A long run outlives your context, and the final
+  report depends on early decisions. Add a line when you or a subagent settles something the spec and tickets left
+  open and another ticket or the user would care about: what was decided, why, and the tickets it affects. Skip
+  routine progress; **Status** covers that.
 
 ## Steps
 
@@ -35,11 +40,12 @@ You are the orchestrator. Get every ticket in the spec built and merged onto one
    - Start an implementer subagent in the background, in its own worktree and branch, based on the integration
      branch.
    - Pass it the ticket's brief. Tell it to build with the `implement` skill, skip its review step, and merge the
-     integration branch tip into its branch before reporting done.
+     integration branch tip into its branch before reporting done. Ask it to report the decisions it made that the
+     brief left open, each with its reason; you can't see its reasoning.
 5. **Merge as each one finishes,** using a merger subagent. On a conflict it can't resolve safely, stop and ask the
    user.
-6. **Update and repeat.** Set the ticket to `done`, recompute the frontier, and start subagents for newly unblocked
-   tickets.
+6. **Update and repeat.** Set the ticket to `done`, log its decisions, recompute the frontier, and start subagents for
+   newly unblocked tickets.
 7. **Review the whole branch** once every ticket is `done`, against the branch you started from. This is the only
    review; reviewing tickets alone misses how they fit together. Use the `review-code` skill if it's available;
    otherwise review the full diff against the spec. Fix the **Act on** findings in one implementer subagent. Bring
@@ -48,7 +54,7 @@ You are the orchestrator. Get every ticket in the spec built and merged onto one
 8. **Clean up** every subagent worktree.
 9. Done when every ticket is `done`, the Act on findings are fixed, and you've reported the integration branch, each
    ticket's outcome, the existing tests changed or deleted and why, the assumptions built in from the spec and
-   tickets, and anything left open. This report is where the user catches a wrong guess.
+   tickets, the decisions in the log, and anything left open. This report is where the user catches a wrong guess.
 
 ## Rules
 
