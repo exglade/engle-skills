@@ -20,6 +20,8 @@ like a key that must exist in two tables.
 - The expected value comes from running the code under test, or recomputes it the way the code does. Take expected
   values from an independent source: a known-good literal, a worked example, the spec.
 - Asserting data the test built itself.
+- A test that something doesn't happen ("no email is sent"), with no matching case where it does. It can pass because
+  the code never ran.
 - Checking an exact error message no caller reads.
 
 **Test:** Imagine two edits. Break the behavior: the test must fail. Restructure the internals without changing

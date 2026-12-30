@@ -24,6 +24,7 @@ behind it. Fix it there.
   fix against theirs.
 - A second fix that keeps the first one's assumption (attack-the-premise).
 - "Works now" with no reproduction before the fix.
+- Only the reported case is fixed. Search for the same cause elsewhere; fix what's in scope and report the rest.
 
 **Test:** Point to the line that removes the cause. If you can't, it's a workaround; say so. Then show a check that
 failed before the fix and passes after, in the hardest realistic state.
