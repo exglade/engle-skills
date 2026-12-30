@@ -7,8 +7,8 @@ license: MIT
 
 # Reflect
 
-Turn what went wrong or slow in a session into changes that stop it happening again. Propose; write only what the
-user approves.
+Turn what went wrong or slow in a session into changes that stop it happening again. Mostly a report: once the
+user approves, apply rule lines and edits to skills in this repo; hand off checks and other skill edits.
 
 ## 1. Read the session
 
@@ -40,14 +40,10 @@ First ask why the agent got it wrong:
 
 Then fix it at the highest level that works; text is the weakest fix, since nothing fails when an agent skips it.
 
-1. **Structure:** remove the wrong path. One owner for each piece of state, one way to do each task, dead code
-   deleted.
-2. **Types:** make the bad state impossible to write.
-3. **Check:** a lint, script, hook, permission rule, or CI step whose error names the fix. Use it for any rule
-   with no exceptions; a rule line only works if the agent remembers it.
-4. **Test:** one that fails on the real past mistake.
-5. **Skill edit:** the lesson came up while a skill ran, so it belongs in that skill.
-6. **Rule line:** one imperative line in the right file, last.
+1. **Check:** anything a tool can catch, by removing the wrong path or with a type, lint, hook, CI step, or test. Use it
+   for any rule with no exceptions.
+2. **Skill edit:** the lesson came up while a skill ran, so it belongs in that skill.
+3. **Rule line:** one imperative line in the right file, last.
 
 For a rule line, pick the scope:
 
@@ -56,14 +52,19 @@ For a rule line, pick the scope:
 | All my projects          | `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`           |
 | This project, the team   | The project's AGENTS.md or CLAUDE.md; ask first       |
 
-## 4. Propose, then apply
+## 4. Propose, then hand off
 
 1. Search each target file for the same rule. If it's there, propose merging or replacing it, not adding another.
-   Suggest trimming a rules file over about 150 lines.
+   If the file is over about 150 lines, suggest trimming it; `enforce-rules` can turn its rules into checks.
 2. List the lessons by reach: most projects first, then this project only. Lead with the few that matter, and
    list the rest in one line each. For each: the evidence (a quote or event), the level, the target, the exact text
    or change, and what the agent would have done differently with it.
-3. Wait for the user to pick. Apply only the picked ones.
-4. For a skill edit, change the skill's source, not an installed copy; say where the source lives.
-5. For a check or test, prove it fails on the past mistake.
-6. Done when the picked changes are applied and you've listed each one and its file.
+3. Wait for the user to pick, then act on the picked ones only:
+   - **Check:** write what should fail, the past mistake that proves it, and the command to run:
+     `/enforce-rules <the mistake>`. Leave building it to that skill, which only the user can start. If it isn't
+     installed, the same text works as a prompt for a coding session.
+   - **Skill edit:** find the skill's source, not an installed copy, which the next update overwrites. If the source is
+     in the current repo, edit it. Otherwise write a brief to paste into a session there: the skill, the problem with
+     its evidence, and the proposed text.
+   - **Rule line:** add it to the file.
+4. Done when each picked lesson is applied, with its file named, or handed off with text the user can paste.
