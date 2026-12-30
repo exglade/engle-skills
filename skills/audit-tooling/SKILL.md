@@ -1,6 +1,6 @@
 ---
 name: audit-tooling
-description: Checks whether a project has the tooling agents need to work safely, from typecheck, lint, and tests to agent hooks, permissions, and secret scanning, skips what would be overkill, and suggests what fits each gap. Use when starting on a project, when agents keep missing errors or breaking things a check would stop, or when the user asks what tooling or agent settings are missing. Not for proving a change works; use a verify-* skill or create-verify-skill. Not for writing AGENTS.md or CLAUDE.md; use write-for-agents. Not for whether a mistake could reach production or be undone; use audit-guardrails.
+description: Checks whether a project has the tooling agents need to work safely, from typecheck, lint, and tests to agent hooks, permissions, and secret scanning, skips what would be overkill, and suggests what fits each gap. Use when starting on a project, when agents keep missing errors or breaking things a check would stop, or when the user asks what tooling or agent settings are missing. Not for proving a change works; use a verify-* skill or create-verify-skill. Not for writing AGENTS.md or CLAUDE.md; use write-for-agents. Not for turning written rules into checks; use enforce-rules. Not for whether a mistake could reach production or be undone; use audit-guardrails.
 disable-model-invocation: true
 license: MIT
 ---
@@ -69,7 +69,8 @@ assume which.
 ## 4. Suggest
 
 - Prefer a check over a rule. A hook, deny rule, CI step, or lint rule fails every time; a line in AGENTS.md works
-  only when the agent remembers it. Instructions should mostly point to commands.
+  only when the agent remembers it. Instructions should mostly point to commands. If the instructions file holds many
+  rules a check could enforce, suggest the user runs `enforce-rules` instead of listing them here.
 - For each gap or weak spot: one default that fits the stack and what the project already uses, plus one line on
   why. "Add `tsc --noEmit` as `typecheck`; the project has TypeScript but no typecheck script."
 - Name the realistic mistake each suggestion stops, and what already stops it. When what's left is unlikely or

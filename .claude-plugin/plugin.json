@@ -14,6 +14,7 @@
     "./skills/clean-comments",
     "./skills/create-verify-skill",
     "./skills/diagnose-bug",
+    "./skills/enforce-rules",
     "./skills/grill-me",
     "./skills/handoff",
     "./skills/how",

@@ -49,6 +49,7 @@ Tell the user what to do next, and why. Suggest; let the user run it.
 | Wire these skills into a project                    | `setup-engle`         |
 | Find missing tooling, tests, or agent settings      | `audit-tooling`       |
 | Keep agents from leaking keys or wiping production  | `audit-guardrails`    |
+| Stop a repeated mistake, or enforce written rules   | `enforce-rules`       |
 | Get the big picture of a repo or one part of it     | `map-code`            |
 | Understand how one area of the code works           | `how`                 |
 | Know why code is built this way                     | `why`                 |
@@ -71,4 +72,5 @@ Tell the user what to do next, and why. Suggest; let the user run it.
 ## Notes
 
 - Manual-only skills run only when typed: `implement-spec`, `handoff`, `improve-code`, `create-verify-skill`,
-  `map-code`, `reflect`, `huh`, `setup-engle`, `audit-tooling`, `audit-guardrails`, and this one.
+  `map-code`, `reflect`, `huh`, `setup-engle`, `audit-tooling`, `audit-guardrails`, `enforce-rules`, and
+  this one.
